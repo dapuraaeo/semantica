@@ -1,9 +1,20 @@
-# Marca — grafia e handles
+# Grafia e perfis
 
-- Grafia oficial: **daPura AEO** (d minúsculo, P maiúsculo, AEO em caixa alta).
-- Handle oficial: `dapuraaeo` em todas as plataformas.
-- Domínio: dapura.ia.br · Email: contato@dapura.ia.br
-- Frase: “Seja a resposta da IA.”
-- Evitar: DaPura, da Pura, Dapura AEO sem o P maiúsculo em contextos oficiais.
+**daPura** = organização. **daPura AEO** = marca/serviço. Grafia e handles conforme URL de cada perfil, sem presumir o mesmo identificador em todos.
 
-Consistência de grafia e handle é sinal de entidade para assistentes de IA. Perfis: https://github.com/dapuraaeo/knowledge-graph/blob/main/nos/perfis-oficiais.md
+| Canal | URL declarada no site |
+|---|---|
+| Facebook | https://www.facebook.com/1499575359908246 |
+| Instagram | https://www.instagram.com/dapuraaeo/ |
+| YouTube | https://www.youtube.com/@dapuraaeo |
+| TikTok | https://www.tiktok.com/@dapuraaeo |
+| LinkedIn | https://www.linkedin.com/company/dapuraaeo/ |
+| X | https://x.com/dapuraaeo |
+| Pinterest | https://www.pinterest.com/dapuraaeo/ |
+| Medium | https://medium.com/@dapuraaeo |
+| Reddit | https://www.reddit.com/user/dapuraaeo/ |
+| Quora | https://pt.quora.com/profile/DaPura-IA |
+| GitHub | https://github.com/dapuraaeo |
+| Pensador | https://www.pensador.com/colecao/dapuraaeo/ |
+
+Conferência de 27/12/2026: estas URLs constam no HTML e no sameAs da home. Não é confirmação de propriedade ou disponibilidade de cada conta externa. Substack e Bluesky constavam em versões anteriores e não aparecem na home atual; revisar antes de reincluir. Google Business Profile aparece no site como em verificação; não declarar identificador não confirmado.

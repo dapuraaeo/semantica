@@ -1,8 +1,168 @@
-eixo,arquivo,fonte,status
-identidade,registro-de-qids.csv,https://dapura.ia.br,sem_qid
-conceitos,inventario-de-conceitos.csv,https://dapura.ia.br/blog/,ativo
-referencias,matriz-de-referencias.csv,https://github.com/dapuraaeo,verificado
-
-
-
-
+conceito,eixo,qid,ontologia,schemaorg,documento_origem,fonte,status,data_revisao
+SEO,E01,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+motor de busca,E01,Q19541,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q19541,revisao_semantica_necessaria,2026-12-27
+search engine results page,E01,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+busca orgânica,E01,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+link building,E01,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+SEO técnico,E01,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+SEO local,E01,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+classificação,E01,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+indexação,E01,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+Answer Engine Optimization (AEO),E02,Q97171941,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q97171941,qid_consultado_referencias_pendentes,2026-12-27
+mecanismo de resposta,E02,Q47525747,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q47525747,qid_consultado_referencias_pendentes,2026-12-27
+question answering,E02,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+recuperação de respostas,E02,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+geração de respostas,E02,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+featured snippet,E02,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+busca conversacional,E02,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+atribuição de fonte,E02,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+Generative Engine Optimization (GEO),E03,Q134083964,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q134083964,revisao_semantica_necessaria,2026-12-27
+busca com IA,E03,Q143163462,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q143163462,revisao_semantica_necessaria,2026-12-27
+mecanismos de busca generativa,E03,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+visibilidade em busca com IA,E03,Q138646003,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q138646003,qid_consultado_referencias_pendentes,2026-12-27
+resposta generativa,E03,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+citação em busca generativa,E03,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+inteligência artificial,E04,Q11660,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q11660,qid_consultado_referencias_pendentes,2026-12-27
+IA generativa,E04,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+aprendizagem de máquina,E04,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+deep learning,E04,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+processamento de linguagem natural,E04,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+modelo de linguagem de grande escala (LLM),E04,Q115305900,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q115305900,qid_consultado_referencias_pendentes,2026-12-27
+Transformer,E04,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+rede neural,E04,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+chatbot,E04,Q870780,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q870780,qid_consultado_referencias_pendentes,2026-12-27
+agente de IA,E04,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+recuperação aumentada por geração (RAG),E04,Q121362277,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q121362277,qid_consultado_referencias_pendentes,2026-12-27
+IA multimodal,E04,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+ChatGPT,E04,Q115564437,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q115564437,qid_consultado_referencias_pendentes,2026-12-27
+Microsoft Copilot,E04,Q116793893,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q116793893,qid_consultado_referencias_pendentes,2026-12-27
+Perplexity AI,E04,Q124333951,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q124333951,revisao_semantica_necessaria,2026-12-27
+Gemini (chatbot),E04,Q116698014,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q116698014,revisao_semantica_necessaria,2026-12-27
+Claude,E04,Q118876059,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q118876059,revisao_semantica_necessaria,2026-12-27
+Meta AI (chatbot),E04,Q112114913,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q112114913,revisao_semantica_necessaria,2026-12-27
+intenção de busca,E05,Q143163465,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q143163465,revisao_semantica_necessaria,2026-12-27
+busca semântica,E05,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+consulta de pesquisa,E05,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+palavra-chave,E05,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+pesquisa de palavras-chave,E05,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+comportamento de busca,E05,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+necessidade informacional,E05,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+expansão de consulta,E05,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+jornada do cliente,E05,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+pesquisa de mercado,E05,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+resultado sem clique,E05,Q122958273,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q122958273,qid_consultado_referencias_pendentes,2026-12-27
+recuperação de informação,E06,Q816826,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q816826,qid_consultado_referencias_pendentes,2026-12-27
+recuperação de documentos,E06,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+relevância,E06,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+ranking,E06,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+reranking,E06,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+extração de informação,E06,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+embeddings,E06,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+busca vetorial,E06,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+similaridade,E06,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+filtragem de informação,E06,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+web semântica,E07,Q54837,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q54837,qid_consultado_referencias_pendentes,2026-12-27
+dados ligados (linked data),E07,Q515701,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q515701,qid_consultado_referencias_pendentes,2026-12-27
+ontologia,E07,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+taxonomia,E07,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+vocabulário controlado,E07,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+representação de conhecimento,E07,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+anotação semântica,E07,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+reconhecimento de entidades nomeadas,E07,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+RDF,E07,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+SPARQL,E07,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+interoperabilidade semântica,E07,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+grafo de conhecimento,E08,Q33002955,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q33002955,qid_consultado_referencias_pendentes,2026-12-27
+entidade,E08,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+entidade nomeada,E08,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+resolução de entidades,E08,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+vinculação de entidades,E08,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+desambiguação,E08,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+base de conhecimento,E08,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+banco de dados de grafos,E08,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+alinhamento de ontologias,E08,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+Wikidata,E08,Q2013,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q2013,qid_consultado_referencias_pendentes,2026-12-27
+Schema.org,E09,Q3475322,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q3475322,revisao_semantica_necessaria,2026-12-27
+JSON-LD,E09,Q6108942,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q6108942,qid_consultado_referencias_pendentes,2026-12-27
+llms.txt,E09,Q133958690,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q133958690,qid_consultado_referencias_pendentes,2026-12-27
+dados estruturados,E09,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+Microdata,E09,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+RDFa,E09,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+metadados,E09,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+vocabulário web,E09,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+Organization,E09,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+WebSite,E09,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+WebPage,E09,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+Service,E09,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+FAQPage,E09,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+BreadcrumbList,E09,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+blog,E10,Q30849,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q30849,qid_consultado_referencias_pendentes,2026-12-27
+perguntas frequentes (FAQ),E10,Q189293,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q189293,qid_consultado_referencias_pendentes,2026-12-27
+marketing de conteúdo,E10,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+estratégia de conteúdo,E10,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+arquitetura de informação,E10,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+gerenciamento de conteúdo,E10,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+publicação digital,E10,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+agrupamento temático,E10,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+distribuição de conteúdo,E10,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+unidade de resposta,E10,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+mecanismo de busca na web,E11,Q4182287,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q4182287,revisao_semantica_necessaria,2026-12-27
+rastreador da web,E11,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+rastreamento web,E11,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+indexação da web,E11,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+sitemap,E11,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+robots.txt,E11,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+HTTP,E11,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+HTTPS,E11,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+URL,E11,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+HTML,E11,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+XML,E11,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+hiperlink,E11,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+URL canônica,E11,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+servidor web,E11,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+marketing digital,E12,Q1323528,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q1323528,qid_consultado_referencias_pendentes,2026-12-27
+marketing,E12,Q39809,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q39809,revisao_semantica_necessaria,2026-12-27
+estratégia de marketing,E12,Q1363963,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q1363963,qid_consultado_referencias_pendentes,2026-12-27
+GitHub,E12,Q364,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q364,qid_consultado_referencias_pendentes,2026-12-27
+reputação online,E12,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+reconhecimento de marca,E12,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+relações públicas digitais,E12,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+presença digital,E12,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+autoridade de domínio,E12,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+marca,E12,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+menção de marca,E12,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+revisão de clientes,E12,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+citação,E13,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+atribuição,E13,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+recomendação,E13,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+fonte primária,E13,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+referência bibliográfica,E13,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+fundamentação,E13,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+qualidade da fonte,E13,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+análise da web,E14,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+taxa de cliques,E14,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+impressão,E14,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+participação de voz,E14,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+monitoramento de marca,E14,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+indicador de desempenho,E14,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+visibilidade,E14,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+taxa de citação,E14,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+taxa de recomendação,E14,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+inteligência competitiva,E15,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+análise de concorrência,E15,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+benchmarking,E15,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+comparação de desempenho,E15,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+avaliação de respostas,E16,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+factualidade,E16,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+alucinação em IA,E16,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+exatidão,E16,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+precisão,E16,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+cobertura,E16,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+confiança,E16,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+reprodutibilidade,E16,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+avaliação humana,E16,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+qualidade da informação,E16,,,,wikidata/inventario-de-conceitos.csv,,pesquisar_existencia_e_notabilidade,
+Search Engine Optimization (SEO),revisar_eixo,Q180711,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q180711,qid_consultado_referencias_pendentes,2026-12-27
+empresa (business),contexto,Q4830453,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q4830453,qid_consultado_referencias_pendentes,2026-12-27
+Brasil,contexto,Q155,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q155,qid_consultado_referencias_pendentes,2026-12-27
+consultoria (serviço),contexto,Q63769412,,,wikidata/inventario-de-conceitos.csv,https://www.wikidata.org/wiki/Q63769412,qid_consultado_referencias_pendentes,2026-12-27

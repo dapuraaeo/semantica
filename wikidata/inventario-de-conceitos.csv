@@ -1,5 +1,168 @@
-conceito,tipo,fonte_publica,status
- daPura AEO,organizacao,https://dapura.ia.br,ativo
-AEO,categoria,https://dapura.ia.br/blog/o-que-e-aeo/,ativo
-llms.txt,arquivo,https://dapura.ia.br/blog/llms-txt-o-que-e/,ativo
-Schema.org,padrao,https://github.com/dapuraaeo/schema,ativo
+conceito,eixo,qid,status,url_consulta,consultado_em
+SEO,E01,,pesquisar_existencia_e_notabilidade,,
+motor de busca,E01,Q19541,revisao_semantica_necessaria,https://www.wikidata.org/wiki/Q19541,2026-12-27
+search engine results page,E01,,pesquisar_existencia_e_notabilidade,,
+busca orgânica,E01,,pesquisar_existencia_e_notabilidade,,
+link building,E01,,pesquisar_existencia_e_notabilidade,,
+SEO técnico,E01,,pesquisar_existencia_e_notabilidade,,
+SEO local,E01,,pesquisar_existencia_e_notabilidade,,
+classificação,E01,,pesquisar_existencia_e_notabilidade,,
+indexação,E01,,pesquisar_existencia_e_notabilidade,,
+Answer Engine Optimization (AEO),E02,Q97171941,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q97171941,2026-12-27
+mecanismo de resposta,E02,Q47525747,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q47525747,2026-12-27
+question answering,E02,,pesquisar_existencia_e_notabilidade,,
+recuperação de respostas,E02,,pesquisar_existencia_e_notabilidade,,
+geração de respostas,E02,,pesquisar_existencia_e_notabilidade,,
+featured snippet,E02,,pesquisar_existencia_e_notabilidade,,
+busca conversacional,E02,,pesquisar_existencia_e_notabilidade,,
+atribuição de fonte,E02,,pesquisar_existencia_e_notabilidade,,
+Generative Engine Optimization (GEO),E03,Q134083964,revisao_semantica_necessaria,https://www.wikidata.org/wiki/Q134083964,2026-12-27
+busca com IA,E03,Q143163462,revisao_semantica_necessaria,https://www.wikidata.org/wiki/Q143163462,2026-12-27
+mecanismos de busca generativa,E03,,pesquisar_existencia_e_notabilidade,,
+visibilidade em busca com IA,E03,Q138646003,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q138646003,2026-12-27
+resposta generativa,E03,,pesquisar_existencia_e_notabilidade,,
+citação em busca generativa,E03,,pesquisar_existencia_e_notabilidade,,
+inteligência artificial,E04,Q11660,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q11660,2026-12-27
+IA generativa,E04,,pesquisar_existencia_e_notabilidade,,
+aprendizagem de máquina,E04,,pesquisar_existencia_e_notabilidade,,
+deep learning,E04,,pesquisar_existencia_e_notabilidade,,
+processamento de linguagem natural,E04,,pesquisar_existencia_e_notabilidade,,
+modelo de linguagem de grande escala (LLM),E04,Q115305900,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q115305900,2026-12-27
+Transformer,E04,,pesquisar_existencia_e_notabilidade,,
+rede neural,E04,,pesquisar_existencia_e_notabilidade,,
+chatbot,E04,Q870780,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q870780,2026-12-27
+agente de IA,E04,,pesquisar_existencia_e_notabilidade,,
+recuperação aumentada por geração (RAG),E04,Q121362277,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q121362277,2026-12-27
+IA multimodal,E04,,pesquisar_existencia_e_notabilidade,,
+ChatGPT,E04,Q115564437,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q115564437,2026-12-27
+Microsoft Copilot,E04,Q116793893,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q116793893,2026-12-27
+Perplexity AI,E04,Q124333951,revisao_semantica_necessaria,https://www.wikidata.org/wiki/Q124333951,2026-12-27
+Gemini (chatbot),E04,Q116698014,revisao_semantica_necessaria,https://www.wikidata.org/wiki/Q116698014,2026-12-27
+Claude,E04,Q118876059,revisao_semantica_necessaria,https://www.wikidata.org/wiki/Q118876059,2026-12-27
+Meta AI (chatbot),E04,Q112114913,revisao_semantica_necessaria,https://www.wikidata.org/wiki/Q112114913,2026-12-27
+intenção de busca,E05,Q143163465,revisao_semantica_necessaria,https://www.wikidata.org/wiki/Q143163465,2026-12-27
+busca semântica,E05,,pesquisar_existencia_e_notabilidade,,
+consulta de pesquisa,E05,,pesquisar_existencia_e_notabilidade,,
+palavra-chave,E05,,pesquisar_existencia_e_notabilidade,,
+pesquisa de palavras-chave,E05,,pesquisar_existencia_e_notabilidade,,
+comportamento de busca,E05,,pesquisar_existencia_e_notabilidade,,
+necessidade informacional,E05,,pesquisar_existencia_e_notabilidade,,
+expansão de consulta,E05,,pesquisar_existencia_e_notabilidade,,
+jornada do cliente,E05,,pesquisar_existencia_e_notabilidade,,
+pesquisa de mercado,E05,,pesquisar_existencia_e_notabilidade,,
+resultado sem clique,E05,Q122958273,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q122958273,2026-12-27
+recuperação de informação,E06,Q816826,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q816826,2026-12-27
+recuperação de documentos,E06,,pesquisar_existencia_e_notabilidade,,
+relevância,E06,,pesquisar_existencia_e_notabilidade,,
+ranking,E06,,pesquisar_existencia_e_notabilidade,,
+reranking,E06,,pesquisar_existencia_e_notabilidade,,
+extração de informação,E06,,pesquisar_existencia_e_notabilidade,,
+embeddings,E06,,pesquisar_existencia_e_notabilidade,,
+busca vetorial,E06,,pesquisar_existencia_e_notabilidade,,
+similaridade,E06,,pesquisar_existencia_e_notabilidade,,
+filtragem de informação,E06,,pesquisar_existencia_e_notabilidade,,
+web semântica,E07,Q54837,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q54837,2026-12-27
+dados ligados (linked data),E07,Q515701,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q515701,2026-12-27
+ontologia,E07,,pesquisar_existencia_e_notabilidade,,
+taxonomia,E07,,pesquisar_existencia_e_notabilidade,,
+vocabulário controlado,E07,,pesquisar_existencia_e_notabilidade,,
+representação de conhecimento,E07,,pesquisar_existencia_e_notabilidade,,
+anotação semântica,E07,,pesquisar_existencia_e_notabilidade,,
+reconhecimento de entidades nomeadas,E07,,pesquisar_existencia_e_notabilidade,,
+RDF,E07,,pesquisar_existencia_e_notabilidade,,
+SPARQL,E07,,pesquisar_existencia_e_notabilidade,,
+interoperabilidade semântica,E07,,pesquisar_existencia_e_notabilidade,,
+grafo de conhecimento,E08,Q33002955,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q33002955,2026-12-27
+entidade,E08,,pesquisar_existencia_e_notabilidade,,
+entidade nomeada,E08,,pesquisar_existencia_e_notabilidade,,
+resolução de entidades,E08,,pesquisar_existencia_e_notabilidade,,
+vinculação de entidades,E08,,pesquisar_existencia_e_notabilidade,,
+desambiguação,E08,,pesquisar_existencia_e_notabilidade,,
+base de conhecimento,E08,,pesquisar_existencia_e_notabilidade,,
+banco de dados de grafos,E08,,pesquisar_existencia_e_notabilidade,,
+alinhamento de ontologias,E08,,pesquisar_existencia_e_notabilidade,,
+Wikidata,E08,Q2013,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q2013,2026-12-27
+Schema.org,E09,Q3475322,revisao_semantica_necessaria,https://www.wikidata.org/wiki/Q3475322,2026-12-27
+JSON-LD,E09,Q6108942,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q6108942,2026-12-27
+llms.txt,E09,Q133958690,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q133958690,2026-12-27
+dados estruturados,E09,,pesquisar_existencia_e_notabilidade,,
+Microdata,E09,,pesquisar_existencia_e_notabilidade,,
+RDFa,E09,,pesquisar_existencia_e_notabilidade,,
+metadados,E09,,pesquisar_existencia_e_notabilidade,,
+vocabulário web,E09,,pesquisar_existencia_e_notabilidade,,
+Organization,E09,,pesquisar_existencia_e_notabilidade,,
+WebSite,E09,,pesquisar_existencia_e_notabilidade,,
+WebPage,E09,,pesquisar_existencia_e_notabilidade,,
+Service,E09,,pesquisar_existencia_e_notabilidade,,
+FAQPage,E09,,pesquisar_existencia_e_notabilidade,,
+BreadcrumbList,E09,,pesquisar_existencia_e_notabilidade,,
+blog,E10,Q30849,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q30849,2026-12-27
+perguntas frequentes (FAQ),E10,Q189293,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q189293,2026-12-27
+marketing de conteúdo,E10,,pesquisar_existencia_e_notabilidade,,
+estratégia de conteúdo,E10,,pesquisar_existencia_e_notabilidade,,
+arquitetura de informação,E10,,pesquisar_existencia_e_notabilidade,,
+gerenciamento de conteúdo,E10,,pesquisar_existencia_e_notabilidade,,
+publicação digital,E10,,pesquisar_existencia_e_notabilidade,,
+agrupamento temático,E10,,pesquisar_existencia_e_notabilidade,,
+distribuição de conteúdo,E10,,pesquisar_existencia_e_notabilidade,,
+unidade de resposta,E10,,pesquisar_existencia_e_notabilidade,,
+mecanismo de busca na web,E11,Q4182287,revisao_semantica_necessaria,https://www.wikidata.org/wiki/Q4182287,2026-12-27
+rastreador da web,E11,,pesquisar_existencia_e_notabilidade,,
+rastreamento web,E11,,pesquisar_existencia_e_notabilidade,,
+indexação da web,E11,,pesquisar_existencia_e_notabilidade,,
+sitemap,E11,,pesquisar_existencia_e_notabilidade,,
+robots.txt,E11,,pesquisar_existencia_e_notabilidade,,
+HTTP,E11,,pesquisar_existencia_e_notabilidade,,
+HTTPS,E11,,pesquisar_existencia_e_notabilidade,,
+URL,E11,,pesquisar_existencia_e_notabilidade,,
+HTML,E11,,pesquisar_existencia_e_notabilidade,,
+XML,E11,,pesquisar_existencia_e_notabilidade,,
+hiperlink,E11,,pesquisar_existencia_e_notabilidade,,
+URL canônica,E11,,pesquisar_existencia_e_notabilidade,,
+servidor web,E11,,pesquisar_existencia_e_notabilidade,,
+marketing digital,E12,Q1323528,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q1323528,2026-12-27
+marketing,E12,Q39809,revisao_semantica_necessaria,https://www.wikidata.org/wiki/Q39809,2026-12-27
+estratégia de marketing,E12,Q1363963,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q1363963,2026-12-27
+GitHub,E12,Q364,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q364,2026-12-27
+reputação online,E12,,pesquisar_existencia_e_notabilidade,,
+reconhecimento de marca,E12,,pesquisar_existencia_e_notabilidade,,
+relações públicas digitais,E12,,pesquisar_existencia_e_notabilidade,,
+presença digital,E12,,pesquisar_existencia_e_notabilidade,,
+autoridade de domínio,E12,,pesquisar_existencia_e_notabilidade,,
+marca,E12,,pesquisar_existencia_e_notabilidade,,
+menção de marca,E12,,pesquisar_existencia_e_notabilidade,,
+revisão de clientes,E12,,pesquisar_existencia_e_notabilidade,,
+citação,E13,,pesquisar_existencia_e_notabilidade,,
+atribuição,E13,,pesquisar_existencia_e_notabilidade,,
+recomendação,E13,,pesquisar_existencia_e_notabilidade,,
+fonte primária,E13,,pesquisar_existencia_e_notabilidade,,
+referência bibliográfica,E13,,pesquisar_existencia_e_notabilidade,,
+fundamentação,E13,,pesquisar_existencia_e_notabilidade,,
+qualidade da fonte,E13,,pesquisar_existencia_e_notabilidade,,
+análise da web,E14,,pesquisar_existencia_e_notabilidade,,
+taxa de cliques,E14,,pesquisar_existencia_e_notabilidade,,
+impressão,E14,,pesquisar_existencia_e_notabilidade,,
+participação de voz,E14,,pesquisar_existencia_e_notabilidade,,
+monitoramento de marca,E14,,pesquisar_existencia_e_notabilidade,,
+indicador de desempenho,E14,,pesquisar_existencia_e_notabilidade,,
+visibilidade,E14,,pesquisar_existencia_e_notabilidade,,
+taxa de citação,E14,,pesquisar_existencia_e_notabilidade,,
+taxa de recomendação,E14,,pesquisar_existencia_e_notabilidade,,
+inteligência competitiva,E15,,pesquisar_existencia_e_notabilidade,,
+análise de concorrência,E15,,pesquisar_existencia_e_notabilidade,,
+benchmarking,E15,,pesquisar_existencia_e_notabilidade,,
+comparação de desempenho,E15,,pesquisar_existencia_e_notabilidade,,
+avaliação de respostas,E16,,pesquisar_existencia_e_notabilidade,,
+factualidade,E16,,pesquisar_existencia_e_notabilidade,,
+alucinação em IA,E16,,pesquisar_existencia_e_notabilidade,,
+exatidão,E16,,pesquisar_existencia_e_notabilidade,,
+precisão,E16,,pesquisar_existencia_e_notabilidade,,
+cobertura,E16,,pesquisar_existencia_e_notabilidade,,
+confiança,E16,,pesquisar_existencia_e_notabilidade,,
+reprodutibilidade,E16,,pesquisar_existencia_e_notabilidade,,
+avaliação humana,E16,,pesquisar_existencia_e_notabilidade,,
+qualidade da informação,E16,,pesquisar_existencia_e_notabilidade,,
+Search Engine Optimization (SEO),revisar_eixo,Q180711,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q180711,2026-12-27
+empresa (business),contexto,Q4830453,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q4830453,2026-12-27
+Brasil,contexto,Q155,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q155,2026-12-27
+consultoria (serviço),contexto,Q63769412,qid_consultado_referencias_pendentes,https://www.wikidata.org/wiki/Q63769412,2026-12-27
