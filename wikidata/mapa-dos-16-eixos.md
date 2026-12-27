@@ -1,5 +1,53 @@
-# Mapa dos 16 eixos
+# 16 eixos de conhecimento — Wikidata e ontologia conceitual
 
-1 Identidade · 2 Categoria · 3 Site · 4 Contato · 5 País · 6 Idioma · 7 Serviços · 8 Conteúdos · 9 Perfis · 10 Relações · 11 Propriedades · 12 Referências · 13 Qualidade · 14 Notoriedade · 15 Consultas · 16 Rastreabilidade.
+Não é o cadastro institucional. A marca fica fora do Wikidata nesta etapa; o inventário é uma fila de pesquisa, não ordem de criação de itens.
 
-Cada eixo tem arquivo próprio nesta pasta e fonte pública verificável.
+## E01 — SEO e mecanismos de busca
+Candidatos: SEO; motor de busca; search engine results page; busca orgânica; link building; SEO técnico; SEO local; classificação; indexação.
+
+## E02 — AEO e mecanismos de resposta
+Candidatos: Answer Engine Optimization (AEO); mecanismo de resposta; question answering; recuperação de respostas; geração de respostas; featured snippet; busca conversacional; atribuição de fonte.
+
+## E03 — GEO e busca generativa
+Candidatos: Generative Engine Optimization (GEO); busca com IA; mecanismos de busca generativa; visibilidade em busca com IA; resposta generativa; citação em busca generativa.
+
+## E04 — Inteligência artificial e modelos de linguagem
+Candidatos: inteligência artificial; IA generativa; aprendizagem de máquina; deep learning; processamento de linguagem natural; modelo de linguagem de grande escala (LLM); Transformer; rede neural; chatbot; agente de IA; recuperação aumentada por geração (RAG); IA multimodal; ChatGPT; Microsoft Copilot; Perplexity AI; Gemini (chatbot); Claude; Meta AI (chatbot).
+
+## E05 — Pesquisa, intenção e comportamento de busca
+Candidatos: intenção de busca; busca semântica; consulta de pesquisa; palavra-chave; pesquisa de palavras-chave; comportamento de busca; necessidade informacional; expansão de consulta; jornada do cliente; pesquisa de mercado; resultado sem clique.
+
+## E06 — Recuperação e processamento da informação
+Candidatos: recuperação de informação; recuperação de documentos; relevância; ranking; reranking; extração de informação; embeddings; busca vetorial; similaridade; filtragem de informação.
+
+## E07 — Engenharia semântica e Web Semântica
+Candidatos: web semântica; dados ligados (linked data); ontologia; taxonomia; vocabulário controlado; representação de conhecimento; anotação semântica; reconhecimento de entidades nomeadas; RDF; SPARQL; interoperabilidade semântica.
+
+## E08 — Entidades e grafos de conhecimento
+Candidatos: grafo de conhecimento; entidade; entidade nomeada; resolução de entidades; vinculação de entidades; desambiguação; base de conhecimento; banco de dados de grafos; alinhamento de ontologias; Wikidata.
+
+## E09 — Schema.org e dados estruturados
+Candidatos: Schema.org; JSON-LD; llms.txt; dados estruturados; Microdata; RDFa; metadados; vocabulário web; Organization; WebSite; WebPage; Service; FAQPage; BreadcrumbList.
+
+## E10 — Conteúdo e arquitetura editorial
+Candidatos: blog; perguntas frequentes (FAQ); marketing de conteúdo; estratégia de conteúdo; arquitetura de informação; gerenciamento de conteúdo; publicação digital; agrupamento temático; distribuição de conteúdo; unidade de resposta.
+
+## E11 — Rastreamento, indexação e infraestrutura web
+Candidatos: mecanismo de busca na web; rastreador da web; rastreamento web; indexação da web; sitemap; robots.txt; HTTP; HTTPS; URL; HTML; XML; hiperlink; URL canônica; servidor web.
+
+## E12 — Presença digital, autoridade e reputação
+Candidatos: marketing digital; marketing; estratégia de marketing; GitHub; reputação online; reconhecimento de marca; relações públicas digitais; presença digital; autoridade de domínio; marca; menção de marca; revisão de clientes.
+
+## E13 — Menções, citações, referências e recomendações por IA
+Candidatos: citação; atribuição; menção de marca; recomendação; fonte primária; referência bibliográfica; fundamentação; qualidade da fonte.
+
+## E14 — Monitoramento e mensuração de visibilidade
+Candidatos: análise da web; taxa de cliques; impressão; participação de voz; monitoramento de marca; indicador de desempenho; visibilidade; taxa de citação; taxa de recomendação.
+
+## E15 — Inteligência competitiva e benchmarking
+Candidatos: inteligência competitiva; análise de concorrência; benchmarking; pesquisa de mercado; comparação de desempenho.
+
+## E16 — Avaliação de respostas e qualidade da informação gerada por IA
+Candidatos: avaliação de respostas; factualidade; alucinação em IA; exatidão; precisão; cobertura; relevância; confiança; reprodutibilidade; avaliação humana; qualidade da informação.
+
+Política: https://www.wikidata.org/wiki/Wikidata:Notability. Cada item exige identidade, referências, relações válidas e revisão de duplicidade; discutir conflitos de interesse. Nenhum objetivo comercial justifica criação ou edição publicitária.

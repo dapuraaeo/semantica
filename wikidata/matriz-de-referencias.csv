@@ -1,8 +1,10 @@
-afirmacao,referencia_publica,status
-nome oficial,https://dapura.ia.br,verificado
-categoria AEO,https://dapura.ia.br/blog/o-que-e-aeo/,verificado
-perfis oficiais,https://github.com/dapuraaeo,verificado
-
-
-
-
+id,fonte,url,escopo
+S01,Google Search Central,https://developers.google.com/search/docs/fundamentals/ai-optimization-guide,Elegibilidade e SEO; sem marcação especial ou llms.txt como fator Google.
+S02,Bing Webmaster Guidelines,https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a,"SEO, descoberta, indexação, grounding e conteúdo; evitar manipulação."
+S03,Wikidata Notability,https://www.wikidata.org/wiki/Wikidata:Notability,Elegibilidade de itens; sem criação por interesse comercial.
+S04,Schema.org,https://schema.org/,Vocabulário e propriedades; marcar apenas fatos da página.
+S05,daPura site,https://dapura.ia.br/,Fonte de fatos próprios observados; não prova notoriedade externa.
+S06,FAQ oficial,https://dapura.ia.br/faq/,Conteúdo e 101 perguntas; fonte própria.
+S07,Planos oficiais,https://dapura.ia.br/aeo/precos/,Escopo/preços publicados; fonte própria.
+S08,OpenAI Bots,https://platform.openai.com/docs/bots,Orientação sobre agentes e controles; consultar versão vigente.
+S09,Bing AI Performance,https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/,Medição por citações e consultas; não confundir com recomendação.

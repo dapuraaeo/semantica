@@ -1,8 +1,8 @@
 # Pendências
-
-- [ ] Cobertura independente para notoriedade
-- [ ] Revisar referências primárias
-- [ ] Só então avaliar criação de item externo
-
-
-
+- [ ] Revisar identidade, aliases, duplicidade, fontes independentes e propriedades de cada QID antes de qualquer edição pública.
+- [ ] Pesquisar candidatos sem QID; registrar itens existentes ou a falta de elegibilidade.
+- [ ] Revisar escopo de produtos/organizações e termos próximos.
+- [ ] Validar relações no Wikidata com propriedades adequadas e referências verificáveis; não forçar conectividade.
+- [ ] Completar mapeamentos de ontologia e Schema.org por conceito, quando aplicável.
+- [ ] daPura: NÃO criar item nem presumir QID nesta etapa.
+A consulta de 37 identificadores em 27/12/2026 confirma retorno dos itens, não a precisão de todas as declarações ou referências.

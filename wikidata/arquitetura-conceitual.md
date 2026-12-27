@@ -1,5 +1,3 @@
 # Arquitetura conceitual
-
-Camadas: entidade local (semantica) → declaração (schema) → grafo (knowledge-graph) → conector externo futuro → monitoramento.
-
-Princípios: fonte canônica em dapura.ia.br, @id estável, sameAs oficiais, sem QID inventado, ativação só com notabilidade.
+Eixos de conhecimento → conceitos identificados → identidade e QIDs pesquisados → fontes → propriedades e relações verificadas → oito grafos internos → aplicação editorial.
+Entidade institucional daPura → schema e grafo local → verificação de consistência. São duas camadas separadas. Sem item ou QID empresarial no Wikidata. Relações internas não significam declaração em Wikidata.
