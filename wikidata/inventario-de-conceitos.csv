@@ -1,0 +1,5 @@
+conceito,tipo,fonte_publica,status
+ daPura AEO,organizacao,https://dapura.ia.br,ativo
+AEO,categoria,https://dapura.ia.br/blog/o-que-e-aeo/,ativo
+llms.txt,arquivo,https://dapura.ia.br/blog/llms-txt-o-que-e/,ativo
+Schema.org,padrao,https://github.com/dapuraaeo/schema,ativo
