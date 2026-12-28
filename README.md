@@ -24,3 +24,6 @@ Perfis: https://github.com/dapuraaeo/knowledge-graph/blob/main/nos/perfis-oficia
 - Site prevalece para fatos comerciais; separar afirmação de prova e hipótese de validação.
 - Para a organização manter identidade única, sem confundir empresa e serviço.
 - Separar ontologia pública da metodologia proprietária. Sem dados de clientes e sem credenciais em repositórios públicos.
+
+## Biblioteca temática
+[16 páginas-pilar publicadas e conectadas](https://github.com/dapuraaeo/blog/blob/main/pilares/README.md). Mapeamento para os eixos E01–E16: [mapa conceitual](wikidata/mapa-dos-16-eixos.md). Os links internos do site não constituem relações ontológicas externas nem justificam novas entidades Wikidata.

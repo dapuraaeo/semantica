@@ -13,8 +13,8 @@
 | Pinterest | https://www.pinterest.com/dapuraaeo/ |
 | Medium | https://medium.com/@dapuraaeo |
 | Reddit | https://www.reddit.com/user/dapuraaeo/ |
-| Quora | https://pt.quora.com/profile/DaPura-IA |
+| Quora | https://pt.quora.com/profile/DaPura-AEO |
 | GitHub | https://github.com/dapuraaeo |
 | Pensador | https://www.pensador.com/colecao/dapuraaeo/ |
 
-Conferência de 27/12/2026: estas URLs constam no HTML e no sameAs da home. Não é confirmação de propriedade ou disponibilidade de cada conta externa. Substack e Bluesky constavam em versões anteriores e não aparecem na home atual; revisar antes de reincluir. Google Business Profile aparece no site como em verificação; não declarar identificador não confirmado.
+Conferência de 28/12/2026: estas URLs constam no HTML e no sameAs da home. Não é confirmação de propriedade ou disponibilidade de cada conta externa. Substack e Bluesky constavam em versões anteriores e não aparecem na home atual; revisar antes de reincluir. Google Business Profile aparece no site como em verificação; não declarar identificador não confirmado.
