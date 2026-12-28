@@ -51,3 +51,23 @@ Candidatos: inteligência competitiva; análise de concorrência; benchmarking; 
 Candidatos: avaliação de respostas; factualidade; alucinação em IA; exatidão; precisão; cobertura; relevância; confiança; reprodutibilidade; avaliação humana; qualidade da informação.
 
 Política: https://www.wikidata.org/wiki/Wikidata:Notability. Cada item exige identidade, referências, relações válidas e revisão de duplicidade; discutir conflitos de interesse. Nenhum objetivo comercial justifica criação ou edição publicitária.
+
+## Correspondência com o site publicado (28/12/2026)
+- E01 — [SEO e mecanismos de busca](https://dapura.ia.br/blog/seo-e-mecanismos-de-busca/)
+- E02 — [AEO e mecanismos de resposta](https://dapura.ia.br/blog/aeo-e-mecanismos-de-resposta/)
+- E03 — [GEO e busca generativa](https://dapura.ia.br/blog/geo-e-busca-generativa/)
+- E04 — [Inteligência artificial e modelos de linguagem](https://dapura.ia.br/blog/inteligencia-artificial-e-modelos-de-linguagem/)
+- E05 — [Pesquisa, intenção e comportamento de busca](https://dapura.ia.br/blog/pesquisa-intencao-e-comportamento-de-busca/)
+- E06 — [Recuperação e processamento da informação](https://dapura.ia.br/blog/recuperacao-e-processamento-da-informacao/)
+- E07 — [Engenharia semântica e Web Semântica](https://dapura.ia.br/blog/engenharia-semantica-e-web-semantica/)
+- E08 — [Entidades e grafos de conhecimento](https://dapura.ia.br/blog/entidades-e-grafos-de-conhecimento/)
+- E09 — [Schema.org e dados estruturados](https://dapura.ia.br/blog/schema-org-e-dados-estruturados/)
+- E10 — [Conteúdo e arquitetura editorial](https://dapura.ia.br/blog/conteudo-e-arquitetura-editorial/)
+- E11 — [Rastreamento, indexação e infraestrutura web](https://dapura.ia.br/blog/rastreamento-indexacao-e-infraestrutura-web/)
+- E12 — [Presença digital, autoridade e reputação](https://dapura.ia.br/blog/presenca-digital-autoridade-e-reputacao/)
+- E13 — [Menções, citações, referências e recomendações por IA](https://dapura.ia.br/blog/mencoes-citacoes-referencias-e-recomendacoes-por-ia/)
+- E14 — [Monitoramento e mensuração de visibilidade](https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/)
+- E15 — [Inteligência competitiva e benchmarking](https://dapura.ia.br/blog/inteligencia-competitiva-e-benchmarking/)
+- E16 — [Avaliação de respostas e qualidade da informação gerada por IA](https://dapura.ia.br/blog/avaliacao-de-respostas-e-qualidade-da-informacao-gerada-por-ia/)
+
+Essas páginas são fontes próprias da daPura, não cobertura independente nem evidência de notabilidade. As relações editoriais não devem ser publicadas como declarações Wikidata.
