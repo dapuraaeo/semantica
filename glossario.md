@@ -14,3 +14,15 @@
 - **Plugue Wikidata:** conector preparado, sem item/QID, até haver notabilidade comprovável.
 
 Artigos: https://dapura.ia.br/blog/ · Método: https://github.com/dapuraaeo/docs/blob/main/metodo-aeo.md
+
+## Acompanhamento e evidências
+- **Indicadores de IA:** termo geral para métricas relacionadas à IA, modelos, sistemas ou processos; não equivale a AEO.
+- **Indicadores de AEO:** métricas de acompanhamento da otimização para mecanismos de resposta e do serviço AEO.
+- **Indicadores de presença em IA:** dimensão específica de presença nominal, citação, recomendação e exatidão observada em respostas de IA.
+- **Painel à Vista:** visão individual de indicadores, documentos e entregas do contrato; interface em homologação.
+- **Indicação por IA:** recomendação explícita favorável no contexto comercial, distinta de nomeação e citação.
+- **Baseline:** referência inicial datada, para comparar medições equivalentes.
+- **Cobertura de coleta:** proporção de respostas válidas em relação às previstas.
+- **Variação em p.p.:** diferença entre taxas expressas em percentuais comparáveis.
+- **Evidência de entrega:** registro verificável do item, do tipo de entrega e do período; roteiro não é publicação.
+[Relações semânticas e sentidos de busca](painel-a-vista.md) · [Dicionário dos indicadores](https://github.com/dapuraaeo/monitoring/blob/main/indicadores-painel.md).
