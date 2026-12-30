@@ -6,6 +6,9 @@ Fonte principal: [Painel à Vista da daPura AEO](https://dapura.ia.br/#painel-a-
 
 | Conceito | Definição e escopo | Fonte |
 | --- | --- | --- |
+| Indicadores de IA | Termo genérico para métricas relacionadas à inteligência artificial; pode abranger desempenho de modelos e processos. Não é sinônimo exato de AEO. | [Indicadores](https://github.com/dapuraaeo/monitoring/blob/main/indicadores-painel.md) |
+| Indicadores de AEO | Métricas aplicadas ao acompanhamento da presença em respostas de IA e do trabalho de otimização de mecanismos de resposta. | [Painel](https://dapura.ia.br/#painel-a-vista) |
+| Indicadores de presença em IA | Denominação específica para as medições observáveis de presença, nomeação, citação, recomendação e exatidão em respostas. | [Indicadores](https://github.com/dapuraaeo/monitoring/blob/main/indicadores-painel.md) |
 | Painel à Vista | Visão individual de acompanhamento do serviço, com informações pertinentes ao plano e aos recursos efetivamente liberados. Interface em homologação. | [Painel](https://dapura.ia.br/#painel-a-vista) |
 | Área do Cliente | Rota pública de orientação; não é o ambiente privado autenticado. | [Área do Cliente](https://dapura.ia.br/area-do-cliente/) |
 | Portal do Cliente | Ambiente individual previsto para acompanhamento e consulta autorizada; acesso privado em homologação. | [FAQ](https://dapura.ia.br/faq/#portal-do-cliente) |
@@ -35,6 +38,10 @@ PV-SEM-11 | relatório | documenta | observações e evidências | Com escopo, p
 PV-SEM-12 | indicador | informa | análise e decisão | Não garante resultado futuro
 
 Essas relações são documentação explicativa associada ao eixo de monitoramento (E14), citações/recomendações (E13) e operação editorial (E10). O [grafo existente](https://github.com/dapuraaeo/knowledge-graph/blob/main/grafos/README.md) continua intacto: a seção não cria entidade, identificador Organization ou Service, propriedade Wikidata, produto ou promessa autônoma. Não presumir que qualquer motor use este mapa como sinal de ranking.
+
+## Variações semânticas de busca
+
+Trabalhar as perguntas “o que são indicadores de IA?”, “quais indicadores de AEO acompanhar?”, “como medir se uma IA indica a minha empresa?” e “como monitorar a visibilidade de uma empresa em respostas de IA?”. Explicar a relação entre os termos, sem identificá-los como sinônimos universais. O termo genérico não implica medir latência, custo, acurácia geral ou segurança de um modelo.
 
 ## Intenções de leitura
 
