@@ -7,3 +7,8 @@ Pesquisa de conceitos públicos em 16 eixos e 8 grafos de referência. A empresa
 - [Referências](matriz-de-referencias.csv)
 - [Pendências](pendencias.md)
 Registro existente não prova notoriedade, precisão semântica nem presença em respostas de IA; auditar antes de editar qualquer item.
+
+## Consolidação 31/12/2026
+- [Arquitetura em três níveis](arquitetura-3-niveis.md)
+- [81 QIDs registrados](registro-de-qids.csv) e [172 decisões](decisoes-semanticas-172.csv).
+- As 43 novas correspondências foram confirmadas quanto ao item/rótulo; nenhuma criação ou edição pública se segue automaticamente.

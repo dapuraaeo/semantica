@@ -27,3 +27,6 @@ Perfis: https://github.com/dapuraaeo/knowledge-graph/blob/main/nos/perfis-oficia
 
 ## Biblioteca temática
 [16 páginas-pilar publicadas e conectadas](https://github.com/dapuraaeo/blog/blob/main/pilares/README.md). Mapeamento para os eixos E01–E16: [mapa conceitual](wikidata/mapa-dos-16-eixos.md). Os links internos do site não constituem relações ontológicas externas nem justificam novas entidades Wikidata.
+
+## Arquitetura ampliada em 31/12/2026
+[Três níveis e 16 eixos](wikidata/arquitetura-3-niveis.md), [81 QIDs registrados localmente](wikidata/registro-de-qids.csv) e [172 decisões](wikidata/decisoes-semanticas-172.csv). Identidade, referência contextual e candidatura permanecem separadas.

@@ -67,3 +67,6 @@ Dois conceitos públicos distintos foram verificados antes e depois de um [lote 
 | Painel à Vista | apresenta informações autorizadas conforme plano | visualização de métricas, sem QID atribuído |
 
 As conexões documentais abrangem E02 (AEO), E03 (GEO e busca com IA), E13 (citações/recomendações) e E14 (monitoramento). Os indicadores permanecem separados: menção, citação, recomendação e exatidão não são sinônimos de uma pontuação composta; fontes, amostra, motor, data e denominador devem acompanhar cada medida. As revisões públicas verificadas foram [2592134646](https://www.wikidata.org/w/index.php?title=Q138644643&oldid=2592134646) e [2592134666](https://www.wikidata.org/w/index.php?title=Q138646003&oldid=2592134666). A daPura continua sem QID e sem vínculo de identidade no Wikidata. Qualquer futura inclusão exige notoriedade própria e revisão independente.
+
+## Arquitetura de três níveis (31/12/2026)
+O Painel integra N1, E14, com dependência de respostas observadas (E13), comparação (E15) e revisão (E16). A camada local tem cinco complementos no inventário: quatro nós editoriais e pontuação Q138644643. Ver [três níveis e 16 eixos](wikidata/arquitetura-3-niveis.md) e [grafo G8](https://github.com/dapuraaeo/knowledge-graph/blob/main/grafos/g08.json). Não implica implantação em produção.

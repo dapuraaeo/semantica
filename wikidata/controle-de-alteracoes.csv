@@ -2,3 +2,6 @@ data,arquivo,alteracao,motivo
 2026-12-27,wikidata/,criacao da estrutura,preparacao semantica sem item
 2026-12-31,wikidata/registro-de-qids.csv,revisão parcial de Q138644643 e Q138646003,dois itens existentes conferidos após lote QuickStatements 1798686757432
 2026-12-31,painel-a-vista.md,correspondências conceituais não equivalentes,documentar medição e visibilidade com fontes independentes
+2026-12-31,wikidata/registro-de-qids.csv,consolidação de 43 correspondências adicionais,81 QIDs no registro local; nenhuma nova edição pública
+2026-12-31,wikidata/inventario-de-conceitos.csv; matriz-de-rastreabilidade.csv; decisoes-semanticas-172.csv,172 linhas; identificação e decisão separadas,167 conceitos históricos e cinco complementos; 56 pendentes preservados
+2026-12-31,wikidata/arquitetura-3-niveis.md,"três níveis, 16 eixos e oito grafos","conexão por função e rastreabilidade, sem equivalência indevida"
