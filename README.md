@@ -44,3 +44,9 @@ R215 — 2026-12-31. HTML comparado à fonte R215; o estado HTTP das alteraçõe
 ## R216 — escopos das referências
 
 [Auditoria parcial de 11 casos sinalizados e 10 amostrados](https://github.com/dapuraaeo/semantica/tree/main/wikidata/auditoria-r216). Meta AI, Claude e Perplexity exigem distinção entre fornecedor, interface e modelo; Gemini é interface/app. Mantidos os 81 QIDs registrados, sem declarar a identidade institucional da daPura ou validação integral.
+
+## R221 — integração editorial do Blogger
+
+[Conector semântico do Blogger](canais/blogger.md).
+
+Canal público complementar, mesma entidade institucional e taxonomia de 16 grupos/41 subgrupos; artigos originais, não cópia do site. [Indicadores de IA e AEO](https://dapuraaeo.blogspot.com/#indicadores) referenciam o Painel à Vista oficial. Sem alterações nos QIDs nem promessa de indexação ou resultados.
