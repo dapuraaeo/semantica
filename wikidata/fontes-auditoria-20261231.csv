@@ -1,0 +1,24 @@
+id,fonte,url,escopo
+S01,Wikidata: notoriedade,https://www.wikidata.org/wiki/Wikidata:Notability,"Referência de política, padrão, pesquisa ou documentação técnica"
+S02,Wikidata: fontes,https://www.wikidata.org/wiki/Help:Sources,"Referência de política, padrão, pesquisa ou documentação técnica"
+S03,Google: funcionamento da busca,https://developers.google.com/search/docs/fundamentals/how-search-works,"Referência de política, padrão, pesquisa ou documentação técnica"
+S04,Google: otimização para IA generativa,https://developers.google.com/search/docs/fundamentals/ai-optimization-guide,"Referência de política, padrão, pesquisa ou documentação técnica"
+S05,"GEO, Aggarwal et al., KDD 2024",https://arxiv.org/abs/2311.09735,"Referência de política, padrão, pesquisa ou documentação técnica"
+S06,"Liu et al., Evaluating Verifiability in Generative Search Engines, EMNLP 2023",https://aclanthology.org/2023.findings-emnlp.467/,"Referência de política, padrão, pesquisa ou documentação técnica"
+S07,"Mehri et al., estudo preliminar de medição, 2026",https://arxiv.org/abs/2611.36697,Preprint; não comprova causalidade de AEO
+S08,Google: relatórios de IA generativa,https://developers.google.com/search/blog/2026/12/search-generative-ai-insights?hl=pt-br,"Referência de política, padrão, pesquisa ou documentação técnica"
+S09,Bing: relatório AI Performance,https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/,"Referência de política, padrão, pesquisa ou documentação técnica"
+S10,Stanford: avaliação de recuperação não ranqueada,https://nlp.stanford.edu/IR-book/html/htmledition/evaluation-of-unranked-retrieval-sets-1.html,"Referência de política, padrão, pesquisa ou documentação técnica"
+S11,Stanford: avaliação de recuperação ranqueada,https://nlp.stanford.edu/IR-book/html/htmledition/evaluation-of-ranked-retrieval-results-1.html,"Referência de política, padrão, pesquisa ou documentação técnica"
+S12,NIST: perfil de riscos de IA generativa,https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf,"Referência de política, padrão, pesquisa ou documentação técnica"
+S13,W3C: SKOS,https://www.w3.org/TR/skos-reference/,"Referência de política, padrão, pesquisa ou documentação técnica"
+S14,W3C: RDF 1.1,https://www.w3.org/TR/rdf11-concepts/,"Referência de política, padrão, pesquisa ou documentação técnica"
+S15,W3C: SPARQL 1.1,https://www.w3.org/TR/sparql11-query/,"Referência de política, padrão, pesquisa ou documentação técnica"
+S16,W3C: OWL,https://www.w3.org/TR/owl-features/,"Referência de política, padrão, pesquisa ou documentação técnica"
+S17,Google: dados estruturados,https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data,"Referência de política, padrão, pesquisa ou documentação técnica"
+S18,Schema.org: vocabulário oficial,https://schema.org/,"Referência de política, padrão, pesquisa ou documentação técnica"
+S19,daPura: mapa local,https://github.com/dapuraaeo/semantica/blob/main/painel-a-vista.md,Fonte institucional própria: não comprova notoriedade
+S20,daPura: registro de QIDs,https://github.com/dapuraaeo/semantica/blob/main/wikidata/registro-de-qids.csv,Fonte institucional própria: não comprova notoriedade
+S21,Lote público de 31/12/2026,https://editgroups.toolforge.org/b/QSv2T/1798686757432,Evidência de alteração pública; não prova ganho em busca
+S22,daPura: metodologia de indicadores,https://github.com/dapuraaeo/monitoring/blob/main/indicadores-painel.md,Fonte institucional própria: não comprova notoriedade
+S23,Mapa dos 16 eixos,https://github.com/dapuraaeo/semantica/blob/main/wikidata/mapa-dos-16-eixos.md,Fonte institucional própria: não comprova notoriedade

@@ -71,3 +71,6 @@ Política: https://www.wikidata.org/wiki/Wikidata:Notability. Cada item exige id
 - E16 — [Avaliação de respostas e qualidade da informação gerada por IA](https://dapura.ia.br/blog/avaliacao-de-respostas-e-qualidade-da-informacao-gerada-por-ia/)
 
 Essas páginas são fontes próprias da daPura, não cobertura independente nem evidência de notabilidade. As relações editoriais não devem ser publicadas como declarações Wikidata.
+
+## Organização por função e cobertura (31/12/2026)
+[Três níveis](arquitetura-3-niveis.md) e [decisões por conceito](decisoes-semanticas-172.csv). E14 inclui a pontuação de visibilidade em busca com IA e os quatro nós locais Indicadores de IA, Indicadores de AEO, Indicadores de presença em IA e Painel à Vista. A linha SEO genérica remete ao nó canônico Q180711; as 16 páginas e ligações de 28/12 não mudaram.
