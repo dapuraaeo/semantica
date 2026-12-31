@@ -43,3 +43,7 @@ R215 — 2026-12-31. HTML comparado à fonte R215; o estado HTTP das alteraçõe
 [Arquitetura semântica oficial](https://dapura.ia.br/aeo/entidade-e-wikidata/#arquitetura-semantica): 3 níveis, 16 eixos, 8 grafos, 51 relações tipadas, 172 registros conceituais e 81 QIDs distintos registrados; vínculo editorial não equivale à identidade Wikidata. [Catálogo de referências](https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81).
 
 [Biblioteca temática](https://dapura.ia.br/blog/): 16 grupos (pilares), 41 subgrupos com âncoras próprias e 1.000 temas/lemas planejados, não artigos publicados. O [mapa único de subgrupos e exemplos de intenção](https://github.com/dapuraaeo/blog/blob/main/pilares/subgrupos.csv) organiza consultas de clientes como hipóteses editoriais, não volumes medidos.
+
+## R216 — escopos das referências
+
+[Auditoria parcial de 11 casos sinalizados e 10 amostrados](https://github.com/dapuraaeo/semantica/tree/main/wikidata/auditoria-r216). Meta AI, Claude e Perplexity exigem distinção entre fornecedor, interface e modelo; Gemini é interface/app. Mantidos os 81 QIDs registrados, sem declarar a identidade institucional da daPura ou validação integral.

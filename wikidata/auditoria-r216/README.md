@@ -1,0 +1,7 @@
+# Auditoria parcial de referências — R216 (31/12/2026)
+11 referências sinalizadas foram examinadas; entre outros 68 registros pendentes, 10 foram selecionados por amostra: nove com escopo técnico corroborado, um com fonte substantiva pendente; 58 não examinados nesta etapa. Dois registros anteriormente parcialmente auditados permanecem sem alteração. Nenhum item recebeu validação integral de declarações, fontes ou notoriedade. Nenhuma edição Wikidata foi executada nesta rodada.
+
+- [11 decisões locais](decisoes-11.csv) · [10 itens amostrados](subset-10.csv).
+- Meta AI Q112114913 é contextual/ambíguo: não equiparar divisão organizacional à interface observada. Perplexity Q124333951: empresa, não interface; Claude Q118876059: família de modelos, não versão/interface. Gemini Q116698014 refere-se à interface/app, não família de modelos. Não substituímos os QIDs nem registramos nova equivalência.
+- A arquitetura de três níveis, 81 referências, 172 registros conceituais, 16 eixos, oito grafos e 51 relações locais é editorial, não hierarquia certificada pelo Wikidata.
+- Uma descrição observada ou fonte técnica específica não prova todas as declarações, aliases ou notoriedade. A daPura AEO não possui QID institucional declarado. Identidade pública, domínio próprio e perfis canônicos sustentam a desambiguação sem equiparar marcas semelhantes. Consulta de pesquisa agregada não mede indexação ou posição real.
