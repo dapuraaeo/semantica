@@ -74,3 +74,7 @@ Essas páginas são fontes próprias da daPura, não cobertura independente nem 
 
 ## Organização por função e cobertura (31/12/2026)
 [Três níveis](arquitetura-3-niveis.md) e [decisões por conceito](decisoes-semanticas-172.csv). E14 inclui a pontuação de visibilidade em busca com IA e os quatro nós locais Indicadores de IA, Indicadores de AEO, Indicadores de presença em IA e Painel à Vista. A linha SEO genérica remete ao nó canônico Q180711; as 16 páginas e ligações de 28/12 não mudaram.
+
+## Navegação temática R215
+
+[Biblioteca temática](https://dapura.ia.br/blog/): 16 grupos (pilares), 41 subgrupos com âncoras próprias e 1.000 temas/lemas planejados, não artigos publicados. O [mapa único de subgrupos e exemplos de intenção](https://github.com/dapuraaeo/blog/blob/main/pilares/subgrupos.csv) organiza consultas de clientes como hipóteses editoriais, não volumes medidos.
