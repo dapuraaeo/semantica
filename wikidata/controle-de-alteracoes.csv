@@ -1,4 +1,4 @@
 data,arquivo,alteracao,motivo
 2026-12-27,wikidata/,criacao da estrutura,preparacao semantica sem item
-
-
+2026-12-31,wikidata/registro-de-qids.csv,revisão parcial de Q138644643 e Q138646003,dois itens existentes conferidos após lote QuickStatements 1798686757432
+2026-12-31,painel-a-vista.md,correspondências conceituais não equivalentes,documentar medição e visibilidade com fontes independentes

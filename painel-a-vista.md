@@ -54,3 +54,16 @@ Responder cada intenção com definição, contexto, evidência e limite. Usar a
 
 ## Revisão de 30/12/2026 — posição na home e distinção de instrumentos
 A seção integral Painel à Vista aparece imediatamente após a resposta direta e os fatos oficiais na home, antes do glossário. O endereço https://dapura.ia.br/#painel-a-vista e o significado das métricas não se alteram. O [diagnóstico instantâneo](https://dapura.ia.br/aeo/auditoria/#audit-form) é um índice indicativo de prontidão baseado em respostas declaradas; não é baseline observada, taxa de recomendação ou medição real do Painel à Vista. [Dossiê público](https://github.com/dapuraaeo/docs/blob/main/paginas/aeo__auditoria.md).
+
+## Revisão Wikidata de 31/12/2026 — visibilidade e medição
+
+Dois conceitos públicos distintos foram verificados antes e depois de um [lote QuickStatements](https://editgroups.toolforge.org/b/QSv2T/1798686757432) (6/6 comandos processados; nenhuma criação de item). A pontuação de visibilidade em busca com IA ([Q138644643](https://www.wikidata.org/wiki/Q138644643)) **mensura** (P2575) a visibilidade em busca com IA ([Q138646003](https://www.wikidata.org/wiki/Q138646003)); a declaração preexistente recebeu referência ao [estudo de 2026, preprint](https://arxiv.org/abs/2611.36697). Os estudos [GEO, KDD 2024](https://arxiv.org/abs/2311.09735) e de 2026 foram acrescentados como URLs descritivas à pontuação; a documentação do [Google](https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports?hl=pt-br) e do [Bing](https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/) à visibilidade. Referências e URLs descritivas não são equivalentes e não validam todas as demais declarações dos itens.
+
+| Nó editorial | Relação explicativa (local) | Conceito público relacionado |
+|---|---|---|
+| Indicadores de IA | categoria mais ampla; não constitui identidade | inteligência artificial e indicadores de desempenho |
+| Indicadores de AEO | métricas aplicadas à avaliação de mecanismos de resposta | [AEO (Q97171941)](https://www.wikidata.org/wiki/Q97171941) |
+| Indicadores de presença em IA | incluem medidas observáveis; pontuação é apenas uma possível síntese | Q138644643 e Q138646003 |
+| Painel à Vista | apresenta informações autorizadas conforme plano | visualização de métricas, sem QID atribuído |
+
+As conexões documentais abrangem E02 (AEO), E03 (GEO e busca com IA), E13 (citações/recomendações) e E14 (monitoramento). Os indicadores permanecem separados: menção, citação, recomendação e exatidão não são sinônimos de uma pontuação composta; fontes, amostra, motor, data e denominador devem acompanhar cada medida. As revisões públicas verificadas foram [2592134646](https://www.wikidata.org/w/index.php?title=Q138644643&oldid=2592134646) e [2592134666](https://www.wikidata.org/w/index.php?title=Q138646003&oldid=2592134666). A daPura continua sem QID e sem vínculo de identidade no Wikidata. Qualquer futura inclusão exige notoriedade própria e revisão independente.
