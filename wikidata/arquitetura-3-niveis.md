@@ -35,3 +35,11 @@ O QID Q138644643 (pontuação) mensura Q138646003 (visibilidade) em relação p�
 - Seis classes Schema.org usam URIs oficiais; conceitos próprios usam vocabulário local. SEO é forma abreviada do nó canônico Q180711, sem duplicação de QID. A daPura permanece sem QID institucional.
 - As páginas, FAQ, Manual Mestre e dados semânticos devem consumir estes eixos **como referência editorial**. Nenhuma nova página ou conteúdo é presumido publicado por esta consolidação.
 - Edições Wiki exigem fontes e regras de [notoriedade](https://www.wikidata.org/wiki/Wikidata:Notability), neutralidade, propriedade adequada e verificação individual. Nenhuma edição pública foi executada nesta consolidação.
+
+## Implementação editorial R215
+
+R215 — 2026-12-31. HTML comparado à fonte R215; o estado HTTP das alterações depende de conferência pública. Esta referência não comprova indexação nem desempenho.
+
+[Arquitetura semântica oficial](https://dapura.ia.br/aeo/entidade-e-wikidata/#arquitetura-semantica): 3 níveis, 16 eixos, 8 grafos, 51 relações tipadas, 172 registros conceituais e 81 QIDs distintos registrados; vínculo editorial não equivale à identidade Wikidata. [Catálogo de referências](https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81).
+
+[Biblioteca temática](https://dapura.ia.br/blog/): 16 grupos (pilares), 41 subgrupos com âncoras próprias e 1.000 temas/lemas planejados, não artigos publicados. O [mapa único de subgrupos e exemplos de intenção](https://github.com/dapuraaeo/blog/blob/main/pilares/subgrupos.csv) organiza consultas de clientes como hipóteses editoriais, não volumes medidos.
