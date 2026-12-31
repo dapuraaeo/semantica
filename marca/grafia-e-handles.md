@@ -12,9 +12,10 @@
 | X | https://x.com/dapuraaeo |
 | Pinterest | https://www.pinterest.com/dapuraaeo/ |
 | Medium | https://medium.com/@dapuraaeo |
+| Blogger | https://dapuraaeo.blogspot.com/ |
 | Reddit | https://www.reddit.com/user/dapuraaeo/ |
 | Quora | https://pt.quora.com/profile/DaPura-AEO |
 | GitHub | https://github.com/dapuraaeo |
 | Pensador | https://www.pensador.com/colecao/dapuraaeo/ |
 
-Conferência de 28/12/2026: estas URLs constam no HTML e no sameAs da home. Não é confirmação de propriedade ou disponibilidade de cada conta externa. Substack e Bluesky constavam em versões anteriores e não aparecem na home atual; revisar antes de reincluir. Google Business Profile aparece no site como em verificação; não declarar identificador não confirmado.
+Conferência atualizada em 30/12/2026: estas URLs constam no HTML e no sameAs da home. Blogger foi confirmado como canal oficial da daPura; o site oficial continua sendo a fonte canônica. Não é confirmação de propriedade ou disponibilidade de cada conta externa. Substack e Bluesky constavam em versões anteriores e não aparecem na home atual; revisar antes de reincluir. Google Business Profile aparece no site como em verificação; não declarar identificador não confirmado.

@@ -51,3 +51,6 @@ Trabalhar as perguntas “o que são indicadores de IA?”, “quais indicadores
 - **Segurança e confiança:** quais dados são contabilizados? O que significa "não disponível"? Como evitar falsas garantias ou exposição de credenciais?
 
 Responder cada intenção com definição, contexto, evidência e limite. Usar a fonte oficial da daPura para fatos comerciais, não repetição artificial de termos ou FAQs inventadas no Schema.
+
+## Revisão de 30/12/2026 — posição na home e distinção de instrumentos
+A seção integral Painel à Vista aparece imediatamente após a resposta direta e os fatos oficiais na home, antes do glossário. O endereço https://dapura.ia.br/#painel-a-vista e o significado das métricas não se alteram. O [diagnóstico instantâneo](https://dapura.ia.br/aeo/auditoria/#audit-form) é um índice indicativo de prontidão baseado em respostas declaradas; não é baseline observada, taxa de recomendação ou medição real do Painel à Vista. [Dossiê público](https://github.com/dapuraaeo/docs/blob/main/paginas/aeo__auditoria.md).
