@@ -40,3 +40,7 @@ R215 — 2026-12-31. HTML comparado à fonte R215; o estado HTTP das alteraçõe
 [Biblioteca temática](https://dapura.ia.br/blog/): 16 grupos (pilares), 41 subgrupos com âncoras próprias e 1.000 temas/lemas planejados, não artigos publicados. O [mapa único de subgrupos e exemplos de intenção](https://github.com/dapuraaeo/blog/blob/main/pilares/subgrupos.csv) organiza consultas de clientes como hipóteses editoriais, não volumes medidos.
 
 [FAQ central](https://dapura.ia.br/faq/): 118 perguntas; 48 FAQs locais (3 em cada pilar) e 14 destaques na home. Não confundir as três contagens.
+
+## R216 — escopos das referências
+
+[Auditoria parcial de 11 casos sinalizados e 10 amostrados](https://github.com/dapuraaeo/semantica/tree/main/wikidata/auditoria-r216). Meta AI, Claude e Perplexity exigem distinção entre fornecedor, interface e modelo; Gemini é interface/app. Mantidos os 81 QIDs registrados, sem declarar a identidade institucional da daPura ou validação integral.
