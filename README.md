@@ -1,4 +1,19 @@
 # Entidade e identidade canônica
+
+## Vigente — R268 · 01/01/2027
+
+[Registro técnico R268](https://github.com/dapuraaeo/docs/blob/main/releases/r268-site-blogger.json) consolida o **site público R266** e a **biblioteca editorial Blogger R267**, sem modificar as publicações ou os ambientes privados. O site é a referência institucional; cada artigo original do Blogger conserva canonical próprio.
+
+- [Mapa Interativo de AEO](https://dapura.ia.br/mapa-aeo/): 1.394 pontos e 5.075 conexões documentadas; zoom, minimização, destaque de relações e tela exclusiva. [Introdução editorial no Blogger](https://dapuraaeo.blogspot.com/#mapa-estrategico) remete ao mapa oficial, não copia a matriz.
+- [Catálogo semântico](https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81): 172 conceitos, 81 QIDs, 16 eixos, 8 grafos e 51 relações conceituais tipadas, preservados; 48 ligações editoriais históricas. Estas contagens são separadas das do mapa documental.
+- [Blog institucional](https://dapura.ia.br/blog/) e [temas do Blogger](https://dapuraaeo.blogspot.com/#topicos): 16 grupos, 41 subgrupos, busca temática e âncoras coerentes; 1.000 temas/lemas planejados (Manual Mestre v2.8), não 1.000 artigos.
+- [FAQ oficial](https://dapura.ia.br/faq/): 124 perguntas estruturadas; [FAQ editorial do Blogger](https://dapuraaeo.blogspot.com/#faq): 18. [Sitemap institucional](https://dapura.ia.br/sitemap.xml): 34 URLs canônicas; [sitemap nativo do Blogger](https://dapuraaeo.blogspot.com/sitemap.xml): artigo inaugural verificado.
+- [Abrangência](https://dapura.ia.br/abrangencia/): atendimento remoto nas 27 UFs, 67 DDDs e 5.571 localidades catalogadas. [Marca registrada no INPI nº 938159682](https://busca.inpi.gov.br/pePI/servlet/MarcasServletController?Action=detail&CodPedido=6101285): registro público, não prova de notabilidade Wikidata.
+- [Diagnóstico](https://dapura.ia.br/aeo/auditoria/#audit-form), [Calculadora](https://dapura.ia.br/#calculadora-retorno), [Painel à Vista](https://dapura.ia.br/#painel-a-vista) e [guia de indicadores](https://dapuraaeo.blogspot.com/#indicadores) permanecem complementares. Imagens ilustrativas; portal individual em homologação.
+- **Integridade:** dados públicos e verificáveis; sem divulgação de senhas, prompts proprietários, topologia privada, dados de clientes ou métricas não observadas. Não há garantia de indexação, citação, recomendação ou venda.
+
+Os registros datados a seguir são históricos e não devem ser lidos como o estado vigente.
+
 Fonte: https://dapura.ia.br/ (HTML e JSON-LD observados em 27/12/2026).
 
 | Campo | Valor |

@@ -1,5 +1,8 @@
 # Conector semântico — biblioteca da daPura
 
+## R267 — conexões atuais
+Introdução editorial [Mapa estratégico](https://dapuraaeo.blogspot.com/#mapa-estrategico) → [mapa oficial](https://dapura.ia.br/mapa-aeo/#mapa), [grafos](https://dapura.ia.br/aeo/grafo-semantico/) e [abrangência](https://dapura.ia.br/abrangencia/). Referências de conteúdo e relatedLink não são sameAs. Identidade canônica permanece; 81 QIDs existentes preservados, nenhuma entidade de marca criada no Wikidata.
+
 Uma única entidade: `https://dapura.ia.br/#organizacao`. O Blogger é canal editorial complementar, não uma segunda organização. A rede utiliza a mesma grafia, descrição e contato públicos e a mesma taxonomia 16/41, sem duplicar o conteúdo institucional.
 
 | Relação | Destino verificável |
